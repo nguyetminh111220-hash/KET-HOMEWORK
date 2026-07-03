@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KET Grammar Practice</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+    background:#f5f7fb;
+}
+
+h1{
+    text-align:center;
+}
+
+.card{
+    background:white;
+    padding:15px;
+    margin:15px 0;
+    border-radius:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.question{
+    margin-bottom:15px;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.check{
+    background:#4CAF50;
+    color:white;
+}
+
+.reset{
+    background:#2196F3;
+    color:white;
+}
+
+#result{
+    margin-top:20px;
+    font-size:22px;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎯 KET Grammar Practice</h1>
+
+<div class="card">
+<label><strong>Student Name:</strong></label><br><br>
+<input type="text" style="width:300px;padding:8px;">
+</div>
+
+<div class="card">
+<h2>Part 1 - Grammar</h2>
+
+<div class="question">
+1. Next week, our English teacher ______ something different.
+<br>
+<input type="radio" name="q1" value="0"> are going to do
+<br>
+<input type="radio" name="q1" value="1"> is going to do
+<br>
+<input type="radio" name="q1" value="0"> going to do
+</div>
+
+<div class="question">
+2. Tim and his classmates ______ football this evening.
+<br>
+<input type="radio" name="q2" value="1"> aren't going to play
+<br>
+<input type="radio" name="q2" value="0"> isn't going to play
+<br>
+<input type="radio" name="q2" value="0"> don't going to play
+</div>
+
+<div class="question">
+3. The running club usually meets ______ Saturday afternoons.
+<br>
+<input type="radio" name="q3" value="1"> on
+<br>
+<input type="radio" name="q3" value="0"> in
+<br>
+<input type="radio" name="q3" value="0"> by
+</div>
+
+<div class="question">
+4. Nadia prefers to go to school ______ bike.
+<br>
+<input type="radio" name="q4" value="1"> by
+<br>
+<input type="radio" name="q4" value="0"> in
+<br>
+<input type="radio" name="q4" value="0"> on
+</div>
+
+<div class="question">
+5. Are you interested ______ learning more about space?
+<br>
+<input type="radio" name="q5" value="1"> in
+<br>
+<input type="radio" name="q5" value="0"> on
+<br>
+<input type="radio" name="q5" value="0"> at
+</div>
+
+<div class="question">
+6. Look! The professional skateboarder ______ us some cool moves.
+<br>
+<input type="radio" name="q6" value="1"> is going to teach
+<br>
+<input type="radio" name="q6" value="0"> are going to teach
+<br>
+<input type="radio" name="q6" value="0"> going to teach
+</div>
+</div>
+
+<div class="card">
+<h2>Part 2 - Real-life English</h2>
+
+<div class="question">
+7. How do you usually go to school?
+<br>
+<input type="radio" name="q7" value="1"> By bike
+<br>
+<input type="radio" name="q7" value="0"> In bike
+<br>
+<input type="radio" name="q7" value="0"> At bike
+</div>
+
+<div class="question">
+8. What are you going to do this weekend?
+<br>
+<input type="radio" name="q8" value="1"> I'm going to visit my grandparents.
+<br>
+<input type="radio" name="q8" value="0"> I visit my grandparents going.
+<br>
+<input type="radio" name="q8" value="0"> I'm visit grandparents.
+</div>
+
+<div class="question">
+9. Which sentence is correct?
+<br>
+<input type="radio" name="q9" value="1"> We are going to play beach volleyball.
+<br>
+<input type="radio" name="q9" value="0"> We going to play beach volleyball.
+<br>
+<input type="radio" name="q9" value="0"> We are play beach volleyball.
+</div>
+
+<div class="question">
+10. My brother is interested ______ astronomy.
+<br>
+<input type="radio" name="q10" value="1"> in
+<br>
+<input type="radio" name="q10" value="0"> on
+<br>
+<input type="radio" name="q10" value="0"> by
+</div>
+</div>
+
+<button class="check" onclick="checkScore()">Check Score</button>
+<button class="reset" onclick="location.reload()">Try Again</button>
+
+<div id="result"></div>
+
+<script>
+function checkScore(){
+
+let score = 0;
+
+for(let i=1;i<=10;i++){
+
+let answer=document.querySelector('input[name="q'+i+'"]:checked');
+
+if(answer){
+score += Number(answer.value);
+}
+}
+
+document.getElementById("result").innerHTML=
+"🎉 Your score: "+score+"/10";
+}
+</script>
+
+</body>
+</html>
